@@ -1,0 +1,6 @@
+[
+  { "question": "Can I get a refund after 5 days?", "expectedFile": "Refund Policy.pdf", "expectedKeywords": ["7 days"] },
+  { "question": "How long does a refund take to process?", "expectedFile": "Refund Policy.pdf", "expectedKeywords": ["business days"] },
+  { "question": "Does the product need to be unused for a refund?", "expectedFile": "Refund Policy.pdf", "expectedKeywords": ["unused"] },
+  { "question": "What is the capital of France?", "expectedFile": null, "expectedKeywords": [] }
+]
